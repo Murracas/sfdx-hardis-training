@@ -3,7 +3,7 @@
 # Course statistics
 
 Read every Monday and after every badge awarded, from the public repositories of the 144 learners who set up the course, and from the badges they claimed.
-Last update: 2026-12-21.
+Last update: 2026-12-22.
 
 ## Started and completed
 
@@ -13,7 +13,7 @@ A level is started when its first branch exists in the learner's repository, and
 |---|---|---|---|---|
 | Level 1 - Contributor basics | 143 | 99% | 93 | 65% |
 | Level 2 - Contributor advanced | 82 | 57% | 47 | 57% |
-| Level 3 - Release Manager | 49 | 34% | 26 | 53% |
+| Level 3 - Release Manager | 49 | 34% | 27 | 55% |
 
 ## Time spent
 
@@ -39,8 +39,8 @@ The median time of the learners who went through, next to the estimate each lab 
 | Labs 2.1 and 2.2 | 40 min | 1 h 09 | 26 min | 67 |
 | Lab 2.3 | 30 min | 49 min | 15 min | 65 |
 | Lab 2.4 | 30 min | 1 h 03 | 17 min | 57 |
-| Lab 2.5 | 30 min | 25 min | 7 min | 53 |
-| Lab 2.6 | 25 min | 28 min | 10 min | 53 |
+| Lab 2.5 | 30 min | 25 min | 7 min | 54 |
+| Lab 2.6 | 25 min | 28 min | 10 min | 54 |
 | Lab 2.7 | 35 min | 45 min | 12 min | 51 |
 | Lab 2.8 | 20 min | 25 min | 7 min | 49 |
 | Lab 2.9 | 30 min | 49 min | 14 min | 48 |
@@ -49,15 +49,15 @@ The median time of the learners who went through, next to the estimate each lab 
 
 | Labs | First estimate | Median | Fastest | Learners |
 |---|---|---|---|---|
-| Lab 3.1 | 50 min | 38 min | 10 min | 35 |
-| Lab 3.2 | 25 min | 26 min | 8 min | 35 |
+| Lab 3.1 | 50 min | 38 min | 10 min | 36 |
+| Lab 3.2 | 25 min | 26 min | 8 min | 36 |
 | Lab 3.3 | 45 min | 51 min | 18 min | 35 |
 | Lab 3.4 | 35 min | 17 min | 6 min | 18 |
 | Lab 3.5 | 35 min | 52 min | 19 min | 18 |
-| Lab 3.6 | 35 min | 57 min | 16 min | 29 |
-| Lab 3.7 | 35 min | 38 min | 16 min | 28 |
-| Labs 3.8 to 3.10 | 1 h 50 | 1 h 46 | 43 min | 28 |
-| Lab 3.11 | 45 min | 50 min | 19 min | 28 |
+| Lab 3.6 | 35 min | 53 min | 14 min | 30 |
+| Lab 3.7 | 35 min | 38 min | 16 min | 29 |
+| Labs 3.8 to 3.10 | 1 h 50 | 1 h 45 | 43 min | 29 |
+| Lab 3.11 | 45 min | 46 min | 19 min | 29 |
 
 ### Lab by lab
 
