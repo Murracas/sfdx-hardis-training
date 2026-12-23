@@ -1,0 +1,4 @@
+mergeTargets:
+  - main
+targetUsername: daniel.murracas.helios2.101179@sbu.dev
+instanceUrl: https://login.salesforce.com
