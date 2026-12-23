@@ -1,3 +1,7 @@
 mergeTargets: []
 targetUsername: daniel.murracas.dark.101179@sbu.dev
 instanceUrl: https://login.salesforce.com
+# helios-prod is a shared Developer Edition org holding Apex outside this project
+# (Experience Cloud autocreated classes), so org-wide coverage is not ours to meet:
+# run and measure the tests of this repository only.
+testLevel: RunRepositoryTests
