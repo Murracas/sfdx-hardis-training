@@ -4,6 +4,10 @@
        Remote site settings are left out on purpose: Lab 3.5 adds Helios_Warehouse. -->
   <!-- Approval processes can contain reference to usernames -->
   <types>
+    <members>Helios_Warehouse</members>
+    <name>RemoteSiteSetting</name>
+  </types>
+  <types>
       <members>*</members>
       <name>ApprovalProcess</name>
   </types>
