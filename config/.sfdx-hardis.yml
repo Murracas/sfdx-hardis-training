@@ -313,3 +313,4 @@ enablePromotionBranches: true
 allowedPromotionSteps:
   - source: uat
     target: preprod
+monitoringRepository: https://github.com/Murracas/sfdx-hardis-training-monitoring
