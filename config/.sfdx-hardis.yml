@@ -23,8 +23,10 @@ orgAuthenticationMode: secretsOnly
 # promotion, never by a User Story. Lab 3.1 adds preprod here, for hotfixes.
 availableTargetBranches:
   - integration
+  - preprod
 availableTargetBranchesLabels:
   - "The shared integration org, where every contributor merges"
+  - "Hotfixes on the production version, agreed with the release manager"
 
 # Branch naming for new User Stories
 branchPrefixChoices:
@@ -307,3 +309,7 @@ customCommands:
         tooltip: Removes the Helios app and its data from an org, once you are done with the course
         command: node scripts/training.mjs teardown
         helpUrl: https://sfdx-hardis-training.cloudity.com/en/level-3-release-manager/
+enablePromotionBranches: true
+allowedPromotionSteps:
+  - source: uat
+    target: preprod
